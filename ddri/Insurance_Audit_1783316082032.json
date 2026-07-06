@@ -1,0 +1,98 @@
+{
+  "carrier": "DDRI",
+  "patient": {
+    "name": "JAMES CALDWELL",
+    "subscriber_name": "JAMES CALDWELL",
+    "member_id": "0002475592",
+    "dob": "01/15/1987",
+    "relationship": "Subscriber"
+  },
+  "plan_details": {
+    "employer_group": "GILBANE BUILDING CO-HIGH PLAN",
+    "group_number": "5185 - 0001",
+    "effective_date": "02/10/2020",
+    "termination_date": "Present",
+    "network_status": "Delta Dental PPO Plus PremierTM",
+    "coverage_type": "Family",
+    "plan_type": "National Coverage"
+  },
+  "financials": {
+    "maximums": [
+      {
+        "category": "Maximum Lifetime Cap",
+        "total": "Unlimited",
+        "used": "N/A",
+        "remaining": "N/A"
+      }
+    ],
+    "deductibles": [],
+    "annual_max": {
+      "category": "Annual Maximum",
+      "total": "$2,000.00",
+      "used": "$0.00",
+      "remaining": "$2,000.00"
+    },
+    "deductible_ind": {
+      "category": "Individual Deductible",
+      "total": "$50.00",
+      "used": "$0.00",
+      "remaining": "$50.00"
+    },
+    "deductible_fam": {
+      "category": "Family Deductible",
+      "total": "$100.00",
+      "used": "$0.00",
+      "remaining": "$100.00"
+    },
+    "ortho_lifetime": {
+      "category": "Elective Orthodontic Lifetime Maximum",
+      "total": "$2,000.00",
+      "used": "$0.00",
+      "remaining": "$2,000.00"
+    },
+    "ortho_deductible": {
+      "total": "None",
+      "used": "None",
+      "remaining": "None"
+    }
+  },
+  "plan_provisions": [
+    {
+      "rule": "Missing Tooth Clause",
+      "value": "Note: This plan does not include a missing tooth clause. In addition, crowns, bridges, partials and complete dentures are paid when the permanent structure is inserted (seated) by the dentist. Member coverage must be active on the date that the permanent structure is inserted and payment is based on benefits available on that day — for example, if the member’s annual maximum has been paid prior to the insertion of the permanent structure, the service will not be paid."
+    },
+    {
+      "rule": "Dependent Age Limit",
+      "value": "Dependent children are covered under these benefits up until the end of the year that they turn 26."
+    }
+  ],
+  "frequency_status": [
+    {
+      "category": "Exams",
+      "used_count": "0 of 2 used",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    },
+    {
+      "category": "Bitewing X-Rays",
+      "used_count": "0 of 2 used",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    },
+    {
+      "category": "Cleaning",
+      "used_count": "1 of 2 used",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    },
+    {
+      "category": "Fluoride",
+      "used_count": "Over Age",
+      "next_eligible": "Not Eligible"
+    },
+    {
+      "category": "Complete x-ray series or panoramic film",
+      "used_count": "N/A",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    }
+  ],
+  "benefit_categories": [],
+  "ddri_data": true
+}

@@ -1,0 +1,661 @@
+{
+  "carrier": "DDRI",
+  "patient": {
+    "name": "JAMES CALDWELL",
+    "subscriber_name": "JAMES CALDWELL",
+    "member_id": "0002475592",
+    "dob": "01/15/1987",
+    "relationship": "Subscriber"
+  },
+  "plan_details": {
+    "employer_group": "GILBANE BUILDING CO-HIGH PLAN",
+    "group_number": "5185 - 0001",
+    "effective_date": "02/10/2020",
+    "termination_date": "Present",
+    "network_status": "Delta Dental PPO Plus PremierTM",
+    "coverage_type": "Family",
+    "plan_type": "National Coverage"
+  },
+  "financials": {
+    "maximums": [
+      {
+        "category": "Maximum Lifetime Cap",
+        "total": "Unlimited",
+        "used": "N/A",
+        "remaining": "N/A"
+      }
+    ],
+    "deductibles": [],
+    "annual_max": {
+      "category": "Annual Maximum",
+      "total": "$2,000.00",
+      "used": "$0.00",
+      "remaining": "$2,000.00"
+    },
+    "deductible_ind": {
+      "category": "Individual Deductible",
+      "total": "$50.00",
+      "used": "$0.00",
+      "remaining": "$50.00"
+    },
+    "deductible_fam": {
+      "category": "Family Deductible",
+      "total": "$100.00",
+      "used": "$0.00",
+      "remaining": "$100.00"
+    },
+    "ortho_lifetime": {
+      "category": "Elective Orthodontic Lifetime Maximum",
+      "total": "$2,000.00",
+      "used": "$0.00",
+      "remaining": "$2,000.00"
+    },
+    "ortho_deductible": {
+      "total": "None",
+      "used": "None",
+      "remaining": "None"
+    }
+  },
+  "plan_provisions": [
+    {
+      "rule": "Missing Tooth Clause",
+      "value": "Note: This plan does not include a missing tooth clause. In addition, crowns, bridges, partials and complete dentures are paid when the permanent structure is inserted (seated) by the dentist. Member coverage must be active on the date that the permanent structure is inserted and payment is based on benefits available on that day — for example, if the member’s annual maximum has been paid prior to the insertion of the permanent structure, the service will not be paid."
+    },
+    {
+      "rule": "Dependent Age Limit",
+      "value": "Dependent children are covered under these benefits up until the end of the year that they turn 26."
+    }
+  ],
+  "frequency_status": [
+    {
+      "category": "Exams",
+      "used_count": "0 of 2 used",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    },
+    {
+      "category": "Bitewing X-Rays",
+      "used_count": "0 of 2 used",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    },
+    {
+      "category": "Cleaning",
+      "used_count": "1 of 2 used",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    },
+    {
+      "category": "Fluoride",
+      "used_count": "Over Age",
+      "next_eligible": "Not Eligible"
+    },
+    {
+      "category": "Complete x-ray series or panoramic film",
+      "used_count": "N/A",
+      "next_eligible": "Next Elig Service Date: 07/06/2026"
+    }
+  ],
+  "benefit_categories": [],
+  "ddri_data": true,
+  "benefit_coverage": {
+    "procedures": [
+      {
+        "procedure_code": "D0120",
+        "description": "PERIODIC ORAL EVALUATION",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": [
+          {
+            "service_date": "07/10/2025",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/23/2022",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "06/21/2022",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/20/2021",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "06/18/2021",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/17/2020",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "06/11/2020",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          }
+        ]
+      },
+      {
+        "procedure_code": "D0180",
+        "description": "COMPREHENSIVE PERIODONTAL EVALUATION",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D0140",
+        "description": "LIMITED ORAL EVALUATION",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D0150",
+        "description": "COMPREHENSIVE ORAL EXAM",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": [
+          {
+            "service_date": "06/23/2023",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          }
+        ]
+      },
+      {
+        "procedure_code": "D0274",
+        "description": "BITEWING X-RAYS - FOUR",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": [
+          {
+            "service_date": "07/10/2025",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/23/2022",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/20/2021",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          }
+        ]
+      },
+      {
+        "procedure_code": "D0210",
+        "description": "INTRAORAL-COMPLETE SERIES OF IMAGES",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": [
+          {
+            "service_date": "12/17/2020",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          }
+        ]
+      },
+      {
+        "procedure_code": "D0330",
+        "description": "PANORAMIC X-RAY",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D0220",
+        "description": "PERIAPICAL X-RAY",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": [
+          {
+            "service_date": "07/10/2025",
+            "tooth_number": "8",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          }
+        ]
+      },
+      {
+        "procedure_code": "D0364",
+        "description": "CONE BEAM CT CAPTURE & INTERPRETATION",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D1110",
+        "description": "CLEANING - ADULT",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": [
+          {
+            "service_date": "06/24/2026",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "11/19/2025",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "07/10/2025",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/13/2024",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/08/2023",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "06/28/2023",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/23/2022",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "06/21/2022",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/20/2021",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "06/18/2021",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "12/17/2020",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          },
+          {
+            "service_date": "06/11/2020",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          }
+        ]
+      },
+      {
+        "procedure_code": "D1120",
+        "description": "CLEANING - CHILD",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D1206",
+        "description": "TOPICAL APPLICATION OF FLUORIDE VARNISH",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": [
+          {
+            "service_date": "06/28/2023",
+            "tooth_number": "NA",
+            "tooth_surface": "NA",
+            "history_notes": "NA"
+          }
+        ]
+      },
+      {
+        "procedure_code": "D1351",
+        "description": "SEALANT - PER TOOTH",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D1510",
+        "description": "SPACE MAINT FIXED, UNILATER PER QUAD",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D2391",
+        "description": "RESIN COMPOSITE 1 SURFACE - POSTERIOR",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "* Yes",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D2740",
+        "description": "CROWN PORCELAIN/CERAMIC",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D2950",
+        "description": "CORE BUILDUP, INCLUDING ANY PINS",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D2962",
+        "description": "LABIAL VENEER (PORCELAIN)-INDIRECT",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D6750",
+        "description": "RETAIN CROWN-PORC HIGH NOBLE METAL",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D5110",
+        "description": "COMPLETE UPPER DENTURE",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D9110",
+        "description": "PALLIATIVE TREATMENT OF DENTAL PAIN",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D9222",
+        "description": "GENERAL ANESTHESIA- FIRST 15 MINUTES",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D4341",
+        "description": "SCALING/ROOT PLANING/ QUADRANT",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D4355",
+        "description": "FULL MOUTH DEBRIDEMENT",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "* Yes",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D4346",
+        "description": "SCALING/GENERALIZED MODERATE/SEVERE",
+        "coverage_percentage": "100 %",
+        "deductible_applies": "No",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D4910",
+        "description": "PERIODONTAL MAINTENANCE",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D4260",
+        "description": "OSSEOUS SURGERY - FOUR OR MORE TEETH",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D4249",
+        "description": "CLINICAL CROWN LENGTHENING - HARD TISSUE",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D3310",
+        "description": "ROOT CANAL - ANTERIOR",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D3330",
+        "description": "ROOT CANAL - MOLAR",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "* Yes",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D7140",
+        "description": "EXTRACTION/ERUPTED TOOTH/EXPOSED ROOT",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D7210",
+        "description": "EXTRACTION/ERUPTED TOOTH W/BONE REMOVAL",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "* Yes",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D7240",
+        "description": "REMOVAL OF IMPACTED TOOTH-FULL BONY",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "* Yes",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D7953",
+        "description": "BONE REPLACEMENT GRAFT RIDGE PRESERV",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D6010",
+        "description": "ENDOSTEAL IMPLANT - SURGICAL PLACEMENT",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      },
+      {
+        "procedure_code": "D6056",
+        "description": "PREFABRICATED ABUTMENT",
+        "coverage_percentage": "80 %",
+        "deductible_applies": "Yes",
+        "waiting_period": "None",
+        "alternate_benefit": "No",
+        "frequency": "N/A",
+        "age_limit": "N/A",
+        "history": []
+      }
+    ]
+  }
+}
